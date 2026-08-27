@@ -12,5 +12,8 @@
   },
   "dependencies": {
     "uuid": "^14.0.2"
+  },
+  "engines": {
+    "node": "v24.18.0"
   }
 }
